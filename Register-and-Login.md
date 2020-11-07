@@ -27,9 +27,9 @@ Initially, users are not allowed to view the details of the website such as conn
 * Go to the website. If you are a new user click on the Sign-up button. If you have already registered, click on the Sign In button.
 * Sign Up page has 5 fields which include first name, last name, email, date of birth, password and confirm password. If you are an existing user, you are asked to enter your name and password.
 * Each field in the register page is mandatory. Hence need to enter all the details to register.
-* Each field is set up with validations like password and confirm password must be matched, checks if email is valid, and if the length of password is not less than 6.
+* Each field is set up with validations like password and confirm password must be matched, checks if the email is valid, and if the length of the password is not less than 6.
 * Once these are satisfied users will be registered in the system and will be redirected to the questionnaire page.
 
 **Status:**
 
-70% complete. Work in Progress.
+**70% complete**. Work in Progress.
