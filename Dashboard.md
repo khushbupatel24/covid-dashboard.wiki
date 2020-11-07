@@ -22,6 +22,6 @@ Each chart card in the dashboard fetches data using Axios from the backend dynam
 
 https://api.github.com/repos/khushbupatel24/covid-data/contents/data/recovered.json
 
-**Status-**
+**Status:**
 
 **It's complete**. It will only be required to update for some new information. 
