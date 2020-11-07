@@ -1,4 +1,4 @@
-**###Description** - 
+**### Description- **
 
 Dashboard is a landing page of the website. It represents the COVID-19 data statistics of different states of CANADA using various graphs.
 
