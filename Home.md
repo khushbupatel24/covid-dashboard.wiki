@@ -1,6 +1,6 @@
 Welcome to the covid-dashboard wiki!
 
-## Overview:
+## Project Description:
 
 Dashboard representing analysed data related to COVID-19 (CANADA) in the form of charts, tables and widgets.
 We will showcase data such as confirmed cases, currently infected public ratio, recovery rate, death rate, COVID tests ratio, regional reopenings (state-wise), people on ventilator using different graphs and date filters etc. The dashboard will reload the data periodically.
