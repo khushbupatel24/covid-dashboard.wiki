@@ -13,7 +13,11 @@ Backend - Mysql
 
 **Images:**
 
+![questionnaire](https://github.com/khushbupatel24/covid-dashboard/blob/main/COVID-19-Health-System-questionniar-page.png)
 
+[Questionnaire page](http://dashboard.patel422.myweb.cs.uwindsor.ca/#/questionnaire)
+
+![questionnaire](https://github.com/khushbupatel24/covid-dashboard/blob/main/COVID-19-Health-System-questionniar-page-2.png)
 **Functionality:**
 
 The questionnaire button is present on the dashboard page of the website. It provides the user to check his symptoms by providing his general information as asked in the survey.
