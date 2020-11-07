@@ -36,4 +36,4 @@ OR
 5. After answering each question you will get to know the results: COVID19 POSITIVE, MILD SYMPTOMS OR NEGATIVE.
 
 **Status:**
-60% complete.Work in Progress.
+**60% complete**. Work in Progress.
