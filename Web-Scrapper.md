@@ -18,12 +18,12 @@ The charts and map are displayed on the dashboard.
 
 **How it works:**
 
-*Web scrapper extracts the data from the URL mentioned below-
+* Web scrapper extracts the data from the URL mentioned below-
 [https://health-infobase.canada.ca/src/data/covidLive/covid19-download.csv](https://health-infobase.canada.ca/src/data/covidLive/covid19-download.csv)* After fetching the data, the data is filtered with respect to the current date and required columns.
 * Next, the data is converted into JSON format.
 * Finally uploaded on the repository (URL given beneath)
 [https://api.github.com/repos/khushbupatel24/covid-data/contents/data](https://api.github.com/repos/khushbupatel24/covid-data/contents/data)
 
-Status:
+**Status:**
 
 It's complete. It will only be required to update for some new information.
