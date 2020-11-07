@@ -2,7 +2,7 @@
 
 This project has a dashboard with various charts representing covid data for Canada. It can be viewable to all the users but to check more details the user has to sign up to the website.
 
-**Technology: **
+**Technology:**
 
 Front-end - Vuejs, HTML
 Backend - MySQL
@@ -18,7 +18,7 @@ API - Python
 
 [Login page](http://dashboard.patel422.myweb.cs.uwindsor.ca/#/Signin)
 
-**Functionality: **
+**Functionality:**
 
 Initially, users are not allowed to view the details of the website such as connect with other users, find users with similar symptoms etc. apart from the dashboard. In order to view the other details, users have to register themselves with their username, password and other details and click the register button to sign up. Once the user is registered, they will be redirected to a questionnaire page where the user has to answer a few questions related to their symptoms to check if they are ill.
 
@@ -30,6 +30,6 @@ Initially, users are not allowed to view the details of the website such as conn
 * Each field is set up with validations like password and confirm password must be matched, checks if email is valid, and if the length of password is not less than 6.
 * Once these are satisfied users will be registered in the system and will be redirected to the questionnaire page.
 
-**Status: **
+**Status:**
 
 70% complete. Work in Progress.
