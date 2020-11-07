@@ -9,6 +9,7 @@ Charts and map - Vuejs, Chartjs, bootstrap, Geo-map, axios.
 ![Dashboard Page](https://github.com/khushbupatel24/covid-dashboard/blob/main/COVID-19-Health-System.png)
 
 [Dashboard Page](http://dashboard.patel422.myweb.cs.uwindsor.ca/#/dashboard)
+
 **Functionality-**
 
 Each chart in the dashboard represents different data such as active cases, total cases, deaths count by states, recovered cases. You can get region wise details of states from the region chart as well. The data shown by the graphs are as per the latest information. 
