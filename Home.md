@@ -19,6 +19,7 @@ D3.js (http://d3js.org/)
 Python - 
 Will be used for data analysis and store into database 
 Create APIs endpoint for dashboard
+
 DB - MySQL
 
 ###  3. Scraper+Scheduler (To fetch data from public APIs) (COVID APIs) ->
