@@ -26,4 +26,4 @@ The charts and map are displayed on the dashboard.
 
 **Status:**
 
-It's complete. It will only be required to update for some new information.
+**It's complete.** It will only be required to update for some new information.
