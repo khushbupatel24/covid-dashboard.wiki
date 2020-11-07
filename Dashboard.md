@@ -24,4 +24,4 @@ https://api.github.com/repos/khushbupatel24/covid-data/contents/data/recovered.j
 
 **Status-**
 
-It's complete. It will only be required to update for some new information. 
+**It's complete**. It will only be required to update for some new information. 
